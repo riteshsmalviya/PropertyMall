@@ -49,7 +49,7 @@ def contact(request):
             Thanks!
         '''
         from_email = 'propertymall247@gmail.com'
-        recipient_list = ['riteshsmalviya03@gmail.com']
+        recipient_list = ['example@gmail.com'] # Replace with your admin email
         
         
         send_mail(subject, message, from_email, recipient_list)
